@@ -33,8 +33,6 @@
 ## 5) Write data back to server
 ### Add a route for adding to REST service
 
-### Running Karma&Jasmine tests
-
 ### New component for saving
 
 
