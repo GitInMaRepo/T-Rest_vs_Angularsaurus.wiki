@@ -31,9 +31,9 @@
 ### A second component for details
 
 ## 5) Write data back to server
-### Add a route for adding to REST service
+### Add a route for saving dinosaurs to REST service
 
-### New component for saving
+### New component and HTTP POST for saving
 
 
 TBC
