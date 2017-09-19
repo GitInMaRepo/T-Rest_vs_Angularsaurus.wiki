@@ -1,3 +1,19 @@
+# Praise where praise is due:
+
+THE angular tutorial  
+https://angular.io/tutorial
+
+NancyFX, REST, Why dinosaurs?  
+http://engineering.laterooms.com/building-microservices-with-nancy-fx/
+
+
+Connect angular to server  
+https://sniederm.wordpress.com/2017/04/12/tutorial-ng2-rest-service/
+
+
+Write data to the server  
+https://www.metaltoad.com/blog/angular-2-using-http-service-write-data-api
+
 # Table Of Lessons
 
 ## 1) Create the server
