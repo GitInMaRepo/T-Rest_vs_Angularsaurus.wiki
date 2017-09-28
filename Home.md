@@ -15,11 +15,11 @@ Write data to the server
 https://www.metaltoad.com/blog/angular-2-using-http-service-write-data-api
 
 
-Get SQLite for .NET via nuget
+Get SQLite for .NET via nuget  
 https://system.data.sqlite.org/index.html/doc/trunk/www/faq.wiki#q5
 
 
-How to SQlite 
+How to SQlite  
 http://www.c-sharpcorner.com/uploadfile/afenster/using-sqlite-with-net/
 
 # Table Of Lessons
