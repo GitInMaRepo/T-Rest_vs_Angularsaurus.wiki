@@ -55,13 +55,13 @@ http://www.c-sharpcorner.com/uploadfile/afenster/using-sqlite-with-net/
 ### A second component for details
 
 ## 5) Write data back to server
-### Add a route for saving dinosaurs to REST service
+### Saving dinosaurs to REST service
 
-### New component and HTTP POST for saving
+### HTTP POST for saving
 
 ### Add a SQLite database to backend
 
-### Refactor backend code to handle database
+### Backend code to handle database
 
 
 TBC
