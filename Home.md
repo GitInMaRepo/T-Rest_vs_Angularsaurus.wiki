@@ -51,6 +51,10 @@ https://www.metaltoad.com/blog/angular-2-using-http-service-write-data-api
 
 ### New component and HTTP POST for saving
 
+### Add a SQLite database to backend
+
+### Refactor backend code to handle database
+
 
 TBC
 
