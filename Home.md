@@ -65,6 +65,7 @@ http://www.c-sharpcorner.com/uploadfile/afenster/using-sqlite-with-net/
 
 ### Frontend code to handle database
 
+## 6) Finishing touches
 ### Routing components
 
 
