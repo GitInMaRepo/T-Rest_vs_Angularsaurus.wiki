@@ -63,6 +63,11 @@ http://www.c-sharpcorner.com/uploadfile/afenster/using-sqlite-with-net/
 
 ### Backend code to handle database
 
+### Frontend code to handle database
+
+### Routing components
+
+
 
 TBC
 
