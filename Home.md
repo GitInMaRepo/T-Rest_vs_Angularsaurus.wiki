@@ -70,7 +70,3 @@ http://www.c-sharpcorner.com/uploadfile/afenster/using-sqlite-with-net/
 
 
 
-TBC
-
-
-
