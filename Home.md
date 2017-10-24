@@ -22,6 +22,11 @@ https://system.data.sqlite.org/index.html/doc/trunk/www/faq.wiki#q5
 How to SQlite  
 http://www.c-sharpcorner.com/uploadfile/afenster/using-sqlite-with-net/
 
+
+Express Framework & a little Mocha/Chai
+https://buddy.works/guides/how-automate-nodejs-unit-tests-with-mocha-chai
+
+
 # Table Of Lessons
 
 ## 1) Create the server
