@@ -73,9 +73,11 @@ https://buddy.works/guides/how-automate-nodejs-unit-tests-with-mocha-chai
 ## 6) Finishing touches
 ### Routing components
 
-### A new service in JavaScript
+### A second "mircoservice"
 
-### Using REST service in new service
+### New service uses the old one
+
+### UI uses the new service
 
 
 
